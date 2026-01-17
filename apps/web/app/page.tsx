@@ -10,7 +10,7 @@ const Page =  () => {
     }
     fetchData();
   }, [])
-  return <div className='bg-red-500 text-white p-4'>
+  return <div className='bg-sadek text-white p-4'>
     <h1>this is web page</h1>
   </div>
 }
